@@ -1,6 +1,6 @@
 <h1><b>OPENCV + CUDA ON NVIDIA JETSON NANO </b></h1>
 
-
+<br></br>
 <img src="https://github.com/MERVEAKCAKAYA/ComparisonImages/blob/main/A.png?raw=true">
 <br></br>
 
