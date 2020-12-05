@@ -1,10 +1,10 @@
 <h1><b>OPENCV + CUDA ON NVIDIA JETSON NANO </b></h1>
 
-<p>This section will explain step by step how to install and use OpenCV with CUDA support in the NVIDIA Jetson Nano Developer Kit.</p>
 
 <img src="https://github.com/MERVEAKCAKAYA/ComparisonImages/blob/main/A.png?raw=true">
 <br></br>
 
+<p>This section will explain step by step how to install and use OpenCV with CUDA support in the NVIDIA Jetson Nano Developer Kit.</p>
 <p>Before starting the steps, make sure that L4T 32.2.1 / JetPack 4.2.2 is installed and that you have made all your connections correctly.</p>
 
 <p><b>Step 1 : </b>
