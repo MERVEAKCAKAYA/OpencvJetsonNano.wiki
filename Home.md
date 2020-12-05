@@ -79,7 +79,7 @@ print cv2.getBuildInformation()
 ```
 <p>If you haven't received an error message, congratulations! Your setup has been successfully completed.<p>
 
-<b>KAYNAKÇA</b>
+<b>REFERENCES</b>
 
 <p>[1] https://www.pyimagesearch.com/2020/03/25/how-to-configure-your-nvidia-jetson-nano-for-computer-vision-and-deep-learning/</p>
 <p>[2] https://www.youtube.com/watch?v=tFGZjVUR_Ck</p>
